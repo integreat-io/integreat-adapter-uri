@@ -39,7 +39,7 @@
     "node": ">= 18"
   },
   "dependencies": {
-    "map-transform": "1.6.0-rc.9"
+    "map-transform": "1.6.0"
   },
   "devDependencies": {
     "@integreat/ts-dev-setup": "^10.0.0",
