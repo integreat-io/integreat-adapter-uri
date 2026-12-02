@@ -43,7 +43,7 @@
   },
   "devDependencies": {
     "@integreat/ts-dev-setup": "^10.0.0",
-    "@types/node": "^26.6.1",
+    "@types/node": "^26.6.11",
     "integreat": "^1.7.1"
   }
 }
